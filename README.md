@@ -33,7 +33,7 @@ The system follows a modular processing pipeline:
 - Convolutional Neural Networks (CNN)
 - PyTorch / TensorFlow
 - Aerial image datasets
-- Linux / Docker (optional)
+- Linux / Docker
 
 ---
 ## Model Architecture: U-Net with ResNet50 Encoder
